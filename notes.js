@@ -112,6 +112,7 @@ console.log("Extra parenthesis");
 
 // TODO comment: let city = (your city)
 //let city = (indianapolis)
+// hi
 let city = "Indianapolis";
 // TODO comment: city = __
 //city = __
