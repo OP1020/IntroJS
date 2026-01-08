@@ -1,153 +1,196 @@
 /*
 Unit 01 - Intro to JavaScript - Block 01 - Variables, Syntax, Comments
-Guided Notes
-Students: fill in the blanks by writing answers in COMMENTS and completing the TODO code.
-Run this file often to see what happens.
+Pair Programming Lab: Variables Boot Camp
+Names: Keyon  Zachai  (Owen)
 
-When finished turn this in via Github and Canvas.
+Instructions:
+- Complete each TODO.
+- Run the file after each section to test.
+- DO NOT use anything we haven't learned yet:
+  ✅ let, const, reassignment (for let), console.log, comments, basic syntax
+  🚫 no functions, no if statements, no loops, no arrays, no objects, no typeof, no template literals
 
-This portion is worth 5 points.
+Roles (switch halfway)
+
+Driver: types, runs the code, shares screen/keyboard
+Navigator: reads instructions, watches for mistakes, explains “why”
+(Optional 3rd) Coach: checks requirements, tests edge cases, keeps time
+
+0–3 min: Assign roles, create file, run it once (expect failures).
+3–15 min: Complete Parts A–C + run tests after each part.
+15 min: Switch Driver/Navigator.
+15–25 min: Complete Parts D–E.
+25–30 min: Clean up: confirm all output matches, add names, push to GitHub
+
+Each person will turn in a complete copy. So make sure all work is present for both students.
+
+When finished turn this in on Github and Canvas.
+
+This portion is worth 15 points.
 */
 
-// ============================================================
-// 0–3 min — Warm-Up: “Code déjà vu”
-// Notice the repeated parts. What’s annoying about this?
-// Variables help because they let us:
-// ✅ Store data for reuse
-// ✅ Reduce repetition
-// ============================================================
+console.log("\n=== PART A: Stop Repeating Yourself (Variables) ===\n");
 
-console.log("Welcome!");
-console.log("Here are the rules...");
-console.log("Be kind.");
-console.log("Welcome!");
-console.log("Here are the rules...");
-console.log("Be kind.");
+// ------------------------------------------------------------
+// 1) Repetition Fix
+// Goal: print the SAME 3 lines TWICE, but only type each message ONCE.
+// Required lines:
+// Welcome!
+// Here are the rules...
+// Be kind.
+// ------------------------------------------------------------
 
-console.log("------------------------------------------------------------");
+// TODO: Create 3 variables: msgWelcome, msgRules, msgKind
+// TODO: Print them in order, then print them again in the same order
 
-// TODO: Use variables to remove repetition.
-// 1) Create a variable called messageWelcome with: "Welcome!"
-// 2) Create a variable called messageRules with: "Here are the rules..."
-// 3) Create a variable called messageKind with: "Be kind."
-// 4) Re-print the same 6 lines using ONLY the variables (no re-typing the text)
+let msgWelcome = "Welcome!";
+let msgRules = "Here are the rules...";
+let msgKind = "Be kind.";
 
-let messageWelcome = "Welcome!";
-let messageRules = "Here are the rules...";
-let messageKind = "Be kind.";
+// TODO: Print twice (6 total console.log lines using ONLY the variables)
+console.log(msgWelcome);
+console.log(msgRules);
+console.log(msgKind);
+console.log(msgWelcome);
+console.log(msgRules);
+console.log(msgKind);
+console.log(msgWelcome);
+console.log(msgRules);
+console.log(msgKind);
+console.log(msgWelcome);
+console.log(msgRules);
+console.log(msgKind);
 
-console.log(messageWelcome);
-console.log(messageRules);
-console.log(messageKind);
-console.log(messageWelcome);
-console.log(messageRules);
-console.log(messageKind);
+console.log("\n=== PART B: let vs const (and Reassignment) ===\n");
 
-console.log("------------------------------------------------------------");
+// ------------------------------------------------------------
+// 2) let Practice (can change)
+// Create a let variable called nickname and set it to "Ace"
+// Print it
+// Reassign nickname to "Wizard"
+// Print it again
+// ------------------------------------------------------------
 
-// ============================================================
-// 3–7 min — What is a variable?
-// A variable is a(n) word that stores a value.
-// We create one by using the operator and let or const.
-//
-// Two big reasons we use variables:
-// 1) Organization: reduces repetition
-// 2) Reuse: change it by reassigning and it updates everywhere.
-// ============================================================
+let nickname = "Ace";
+console.log("nickname =", nickname);
 
-// ============================================================
-// 7–12 min — Variable keywords
-// Fill in:
-// let = used when the value might be changed
-// const = used when the value should not be changed
-// (We usually avoid var because it can cause is confusing with scope)
-// ============================================================
+// TODO: reassign nickname
+nickname = "Wizard";
+console.log("nickname =", nickname);
 
-// Example: let (can change)
-let username = "Ada";
-console.log("username =", username);
+// ------------------------------------------------------------
+// 3) const Practice (should not change)
+// Create a const variable called schoolName set to "Warren Central"
+// Print it
+// IMPORTANT: Do NOT reassign it.
+// ------------------------------------------------------------
 
-username = "Grace"; // reassignment (changing the value)
-console.log("username =", username);
+const schoolName = "Warren Central";
+console.log("schoolName =", schoolName);
 
-// Example: const (should NOT change)
-const school = "Warren Central";
-console.log("school =", school);
+console.log("\n=== PART C: Syntax + Comments (Fix the Broken Code) ===\n");
 
-// IMPORTANT:
-// If you try to reassign a const, it will give you an error.
+// ------------------------------------------------------------
+// 4) Fix the broken lines (one at a time)
+// Directions:
+// - Uncomment ONE line
+// - Fix the syntax
+// - Run the file to confirm it works
+// - Then move to the next line
+// ------------------------------------------------------------
 
-// ============================================================
-// 12–18 min — Syntax basics (how JS is shaped)
-// Fill in:
-// - A statement often ends with a semicolon (;).
-// - JavaScript is case sensitive (A != a).
-// - Strings need quotes: double or single.
-// - Parentheses ( ) are used for function arguements or grouping.
-// - Single-line comments start with //.
-// - Multi-line comments start with /* and end with */.
-// ============================================================
+console.log("This string never closes");
+console.log('This one also never closes');
+console.log("Missing a parenthesis");
+console.log ("console.log needs parentheses");
+console.log("Extra parenthesis");
 
-// Single-line comment example:
-// This line is a comment and does not run.
+// ------------------------------------------------------------
+// 5) Comment Check
+// Add a comment ABOVE each line explaining what it does.
+// ------------------------------------------------------------
 
-/*
-Multi-line comment example:
-These lines are comments and do not run.
-*/
-
-// TODO: Fix the lines below so they run correctly.
-// Steps:
-// 1) Uncomment ONE line at a time
-// 2) Fix it
-// 3) Run the file
-// 4) Repeat
-
-// console.log("This quote never closes);
-// console.log('This one also never closes);
-// console.log("Missing a parenthesis";
-// console.log "console.log needs parentheses";
-
-// ============================================================
-// 18–26 min — Creating variables (declare + assign)
-// Rules for variable names (identifiers):
-// - Can include letters, numbers, _
-// - Cannot start with a number
-// - Cannot be a JavaScript keyword
-// - Use camelCase: when naming a variable.
-// ============================================================
-
-// TODO 1: Create a let variable called firstName and assign your first name as text.
-let firstName = "Owen";
-
-// TODO 2: Create a const variable called courseName and assign: "Intro to JavaScript"
-const courseName = "Intro to Javascript";
-
-// TODO 3: Print both variables using console.log
-console.log("firstName =", firstName);
-console.log("courseName =", courseName);
-
-// TODO 4: Reassign firstName to a different name (let can change).
-// Then print it again.
-firstName = "Oliver";
-console.log("firstName =", firstName);
-
-// TODO 5: Try (but DO NOT leave it uncommented when submitting):
-// Uncomment this line to see what happens when you reassign a const.
-// courseName = "Something Else";
-
-// ============================================================
-// 26–30 min — Comments as “explaining your thinking”
-// Add a comment above each line explaining what it does.
-// ============================================================
-
-// TODO: Add a comment above this line:
-// City Variable
+// TODO comment: let city = (your city)
+//let city = (indianapolis)
 let city = "Indianapolis";
-
-// TODO: Add a comment above this line:
-// Prints City Variable
+// TODO comment: city = __
+//city = __
 console.log("city =", city);
 
-console.log("------------------------------------------------------------");
-console.log("✅ U1B1 Guided Notes complete once all blanks + TODOs are finished.");
+console.log("\n=== PART D: Naming Rules + Clean Output ===\n");
+
+// ------------------------------------------------------------
+// 6) Good variable names (camelCase)
+// Create these variables exactly (spelling matters):
+// - firstName  (your first name)
+// - lastName   (your last name)
+// - classPeriod (example: "2nd" or "B" or "3")
+// Then print them like this (exact labels):
+// firstName = __
+// lastName = __
+// classPeriod = __
+// ------------------------------------------------------------
+
+let firstName = "Keyon";
+let lastName = "Ashby";
+let classPeriod = "P2";
+
+console.log("firstName =", firstName);
+console.log("lastName =", lastName);
+console.log("classPeriod =", classPeriod);
+
+// ------------------------------------------------------------
+// 7) Identifiers: what's allowed?
+// For each line below, write YES or NO (in a comment) if it is a valid variable name.
+// DO NOT create the variables. Just answer in comments.
+// ------------------------------------------------------------
+
+// 7a) let 2cool = "nope";        // YES / NO: no
+// 7b) let my_name = "ok";        // YES / NO: no
+// 7c) let class = "reserved";    // YES / NO: yes
+// 7d) let firstName = "ok";      // YES / NO: yes
+// 7e) let $total = 10;           // YES / NO: no
+
+console.log("\n=== PART E: Final Team Challenge (All Variables, No New Tools) ===\n");
+
+// ------------------------------------------------------------
+// 8) Build a simple “profile” printout using ONLY variables + console.log
+//
+// Requirements:
+// - Create 5 variables:
+//   1) const courseTitle = "Intro to JavaScript"
+//   2) let studentOne = "<name>"
+//   3) let studentTwo = "<name>"
+//   4) const assignmentName = "Variables Boot Camp"
+//   5) let status = "IN PROGRESS"
+//
+// - Print EXACTLY this format (labels must match):
+// Course: Intro to JavaScript
+// Assignment: Variables Boot Camp
+// Pair: <studentOne> & <studentTwo>
+// Status: IN PROGRESS
+//
+// - Then reassign status to "DONE" and print ONLY this line:
+// Status: DONE
+// ------------------------------------------------------------
+
+const courseTitle = "Intro to JavaScript";
+let studentOne = "<Zachai>";
+let studentTwo = "<Owen>";
+const assignmentName = "Variables Boot Camp";
+let status = "IN PROGRESS";
+
+console.log("Course:", courseTitle);
+console.log("Assignment:", assignmentName);
+console.log("Pair:", studentOne, "&", studentTwo);
+console.log("Status:", status);
+
+// TODO: reassign status to "DONE"
+status = "DONE";
+console.log("Status:", status);
+
+// ============================
+// TEST ZONE (Do not delete)
+// ============================
+// There are no “automated” tests yet in U1B1 (we haven’t learned that).
+// Your “test” is running the file and checking the output carefully.
